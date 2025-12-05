@@ -1,0 +1,6 @@
+crewai
+crewai[tools,google-genai]
+python-dotenv
+streamlit
+chromadb
+langchain-google-genai

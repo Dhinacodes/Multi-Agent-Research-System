@@ -1,0 +1,5 @@
+.env
+__pycache__/
+knowledge_base.txt
+*.pyc
+.DS_Store
